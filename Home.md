@@ -5,6 +5,11 @@ I was quite disappointed, that Apple does not allow us to create custom watch fa
 # Disclaimer
 This is an app, that cannot be distributed on the App Store. Apple does not allow us to distribute apps, which sole purpose is to show the time. The only way to use this app is to have a developer account, download the sources, compile them yourself and install them on your device.
 
+# How to read the watch
+Big orange lines show you 12 a.m., 6 a.m., 12 a.m. and 18 a.m. When the hand is down - it is midnight, to the left - it is morning, up - it is noon, to the right - it is evening.
+Small lines are always the half of an hour.
+The dots show you every 15 minutes.
+
 # Why?
 I've decided to upload this code, because of two reasons:
 1. I would like to show, that there are (although very limited) possibilities to have some custom "watch faces". I hope that Apple would allow us at some point to develop our own watch faces. There are a lot of cool ideas out there, which are just missing and not possible to develop using "allowed" techniques.
